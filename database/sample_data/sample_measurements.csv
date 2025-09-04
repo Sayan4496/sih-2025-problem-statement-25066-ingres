@@ -1,0 +1,20 @@
+station_id,measurement_date,water_level,water_level_quality,ph,electrical_conductivity,total_dissolved_solids,chloride,fluoride,nitrate,arsenic,iron,temperature,turbidity,data_source,data_quality,remarks
+GW001,2023-01-15 10:00:00,5.2,good,7.2,450.0,320.0,45.0,0.8,12.0,0.01,0.3,25.0,2.1,CGWB,verified,Good quality water
+GW001,2023-02-15 10:00:00,5.8,good,7.1,460.0,325.0,47.0,0.9,13.0,0.01,0.3,26.0,2.0,CGWB,verified,Stable quality
+GW001,2023-03-15 10:00:00,6.1,fair,7.0,480.0,340.0,50.0,1.0,15.0,0.02,0.4,28.0,2.2,CGWB,verified,Seasonal variation
+GW002,2023-01-15 10:00:00,4.8,good,7.3,420.0,300.0,40.0,0.7,10.0,0.01,0.2,24.0,1.8,CGWB,verified,Excellent quality
+GW002,2023-02-15 10:00:00,5.2,good,7.2,430.0,305.0,42.0,0.8,11.0,0.01,0.2,25.0,1.9,CGWB,verified,Consistent quality
+GW003,2023-01-15 10:00:00,8.5,fair,6.8,650.0,480.0,85.0,1.2,25.0,0.05,0.8,30.0,3.5,CGWB,verified,Urban impact
+GW003,2023-02-15 10:00:00,9.1,poor,6.5,720.0,520.0,95.0,1.5,30.0,0.08,1.0,32.0,4.2,CGWB,verified,Declining quality
+GW004,2023-01-15 10:00:00,12.3,good,7.4,380.0,280.0,35.0,0.6,8.0,0.01,0.1,22.0,1.5,CGWB,verified,Good aquifer
+GW004,2023-02-15 10:00:00,12.8,good,7.3,390.0,285.0,36.0,0.7,9.0,0.01,0.1,23.0,1.6,CGWB,verified,Stable conditions
+GW005,2023-01-15 10:00:00,15.2,fair,7.8,580.0,420.0,75.0,1.8,20.0,0.03,0.6,35.0,2.8,CGWB,verified,Arid region
+GW005,2023-02-15 10:00:00,16.1,poor,7.6,620.0,450.0,80.0,2.0,22.0,0.04,0.7,37.0,3.1,CGWB,verified,High salinity
+GW006,2023-01-15 10:00:00,3.5,good,6.9,520.0,380.0,65.0,1.1,18.0,0.02,0.5,28.0,2.5,CGWB,verified,Coastal influence
+GW006,2023-02-15 10:00:00,3.8,good,6.8,540.0,390.0,68.0,1.2,19.0,0.03,0.5,29.0,2.6,CGWB,verified,Stable parameters
+GW007,2023-01-15 10:00:00,7.2,good,7.5,480.0,350.0,55.0,0.9,14.0,0.02,0.4,26.0,2.2,CGWB,verified,Industrial area
+GW007,2023-02-15 10:00:00,7.8,fair,7.4,500.0,365.0,58.0,1.0,16.0,0.03,0.4,27.0,2.3,CGWB,verified,Minor changes
+GW008,2023-01-15 10:00:00,2.1,good,6.7,680.0,490.0,90.0,1.3,28.0,0.06,0.9,31.0,3.8,CGWB,verified,Delta region
+GW008,2023-02-15 10:00:00,2.5,fair,6.5,720.0,520.0,95.0,1.5,30.0,0.08,1.0,33.0,4.1,CGWB,verified,Seasonal variation
+GW009,2023-01-15 10:00:00,6.8,good,7.1,440.0,320.0,48.0,0.8,13.0,0.01,0.3,25.0,2.0,CGWB,verified,Good quality
+GW009,2023-02-15 10:00:00,7.2,good,7.0,450.0,325.0,50.0,0.9,14.0,0.02,0.3,26.0,2.1,CGWB,verified,Consistent

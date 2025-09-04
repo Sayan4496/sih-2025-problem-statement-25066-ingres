@@ -1,0 +1,16 @@
+station_id,name,state,district,block,village,latitude,longitude,elevation,station_type,is_active
+GW001,Punjab Monitoring Station 1,Punjab,Amritsar,Amritsar-I,Ranjit Avenue,31.6340,74.8723,234.5,observation,true
+GW002,Punjab Monitoring Station 2,Punjab,Ludhiana,Ludhiana-I,Civil Lines,30.9010,75.8573,247.8,piezometer,true
+GW003,Maharashtra Monitoring Station 1,Maharashtra,Mumbai,Mumbai City,Fort,18.9220,72.8347,11.0,observation,true
+GW004,Karnataka Monitoring Station 1,Karnataka,Bangalore,Bangalore North,Hebbal,13.0359,77.5970,920.0,observation,true
+GW005,Rajasthan Monitoring Station 1,Rajasthan,Jaipur,Jaipur,Civil Lines,26.9124,75.7873,431.0,observation,true
+GW006,Tamil Nadu Monitoring Station 1,Tamil Nadu,Chennai,Chennai Central,Anna Salai,13.0827,80.2707,6.7,observation,true
+GW007,Gujarat Monitoring Station 1,Gujarat,Ahmedabad,Ahmedabad City,Ellisbridge,23.0225,72.5714,53.0,observation,true
+GW008,West Bengal Monitoring Station 1,West Bengal,Kolkata,Kolkata,Esplanade,22.5726,88.3639,9.0,observation,true
+GW009,Andhra Pradesh Monitoring Station 1,Andhra Pradesh,Hyderabad,Hyderabad,Secunderabad,17.3850,78.4867,542.0,observation,true
+GW010,Kerala Monitoring Station 1,Kerala,Thiruvananthapuram,Thiruvananthapuram,Palayam,8.5241,76.9366,10.0,observation,true
+GW011,Madhya Pradesh Monitoring Station 1,Madhya Pradesh,Bhopal,Bhopal,Arera Colony,23.2599,77.4126,527.0,observation,true
+GW012,Uttar Pradesh Monitoring Station 1,Uttar Pradesh,Lucknow,Lucknow,Hazratganj,26.8467,80.9462,123.0,observation,true
+GW013,Bihar Monitoring Station 1,Bihar,Patna,Patna,Patna City,25.5941,85.1376,53.0,observation,true
+GW014,Odisha Monitoring Station 1,Odisha,Bhubaneswar,Bhubaneswar,Unit-I,20.2961,85.8245,45.0,observation,true
+GW015,Assam Monitoring Station 1,Assam,Guwahati,Guwahati,Pan Bazaar,26.1445,91.7362,55.5,observation,true
